@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Dancing_Script } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/react";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -54,6 +55,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${playfair.variable} ${dancing.variable}`}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
